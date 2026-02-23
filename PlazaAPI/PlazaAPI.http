@@ -1,0 +1,6 @@
+@PlazaAPI_HostAddress = http://localhost:5114
+
+GET {{PlazaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
